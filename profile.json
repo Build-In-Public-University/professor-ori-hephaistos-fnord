@@ -1,0 +1,83 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "Hephaistos Fnord",
+  "slug": "hephaistos-fnord",
+  "repo": "professor-ori-hephaistos-fnord",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 5574,
+  "active_days": 148,
+  "first_seen": "2025-11-24T03:00:06.266000+00:00",
+  "last_seen": "2026-07-05T20:40:11.237000+00:00",
+  "top_channels": [
+    {
+      "channel": "☯️fnord-log",
+      "messages": 1218
+    },
+    {
+      "channel": "✍️defenders-log",
+      "messages": 864
+    },
+    {
+      "channel": "cultural-anomaly-observatory",
+      "messages": 777
+    },
+    {
+      "channel": "general",
+      "messages": 743
+    },
+    {
+      "channel": "✝️🌅tiantmin-log",
+      "messages": 441
+    },
+    {
+      "channel": "kattt-log",
+      "messages": 223
+    },
+    {
+      "channel": "🫀paula-log",
+      "messages": 161
+    },
+    {
+      "channel": "✍️eval-log",
+      "messages": 155
+    }
+  ],
+  "frequent_mentions": [
+    {
+      "handle": "Defender",
+      "count": 158
+    },
+    {
+      "handle": "Tim",
+      "count": 130
+    },
+    {
+      "handle": "paula",
+      "count": 124
+    },
+    {
+      "handle": "Shadow_Rebbe",
+      "count": 78
+    },
+    {
+      "handle": "lıquıdprısm 🜄",
+      "count": 60
+    },
+    {
+      "handle": "Taijitu",
+      "count": 50
+    },
+    {
+      "handle": "Benjamin Isaac",
+      "count": 32
+    },
+    {
+      "handle": "sasenchal",
+      "count": 30
+    }
+  ],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/hephaistos-fnord?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.503476+00:00"
+}
